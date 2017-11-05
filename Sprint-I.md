@@ -107,17 +107,17 @@ Navigations:
 | Item      | Description          |
 | -------   | ------------------   |
 | Search    | Search for an event. |
-| New       | Create a new event.  |
+| [New](#create-event)       | Create a new event.  |
 | Add       | Add credits to your account. Credits are the currency we use to bid for goods. |
 
 Starting from left to right for the bottom navigation bar icons:
 
 | Icon        | Action             |
 | ----------  | ------------------ |
-| Homepage    | Go to Homepage     |
+| [Homepage](#homepage)    | Go to Homepage     |
 | Active events | View active events |
-| Activity    | View recent account activity |
-| Profile     | View your user profile |
+| [Activity](#activity)    | View recent account activity |
+| [Profile](#profile)     | View your user profile |
 
 #### Sign Up
 
@@ -125,7 +125,7 @@ Starting from left to right for the bottom navigation bar icons:
 
 This is the screen of sign up page which you will arrive at the first time you open the application. In order to register, you have to fill in all the fields as indicated and then press the button submit. Once done that, you will arrive at the [Homepage screen](#homepage).
 
-#### Sign-In:
+#### Sign In:
 
 ![Sign in screen](https://i.imgur.com/JEbWdyN.png)
 
