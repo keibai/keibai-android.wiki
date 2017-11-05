@@ -1,1 +1,2 @@
-Welcome to the keibai-android wiki!
+- [Sprint I](https://github.com/keibai/keibai-android/wiki/Sprint-I)
+- [Management Comments and Notes](https://github.com/keibai/keibai-android/wiki/Management-Comments-and-Notes)
