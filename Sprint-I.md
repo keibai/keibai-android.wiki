@@ -94,7 +94,7 @@ Also, we have to finish few auction layouts that are left, as we expected, and w
 
 ## Sprint Planning Meeting
 
-### Mockup and Navigation
+### Mockups and Navigation
 
 #### Homepage
 
@@ -189,3 +189,67 @@ This screen shows a more detailed list of all the bids that have been done to an
 ![Activity screen](https://i.imgur.com/KSOtJX4.png)
 
 This screen shows all the historical bid you have done during the event. Unlike the previous screen, this will only list information about your bids. 
+
+### Data models
+
+```
+User
+	- id: int
+	- name: string
+	- lastName: string
+	- password: string
+	- email: string
+	- country: string
+	- city: string
+	- address: string
+	- zipCode: string
+	- credit: float
+	- createdAt: Date
+	- updatedAt: Date
+
+Event
+id: int
+name: string
+owner: User
+auctionType: EventType
+auctionTime: int (seconds)
+category: Category
+location: string
+createdAt: Date
+updatedAt: Date
+
+AuctionType (ENGLISH, DUTCH, COMBINATORIAL)
+Id: int
+Name: string
+
+Category (ART, FISH…)
+id: int
+name: string
+
+Auction
+	- id: int
+	- name: string
+	- owner: (FK: User ID) (Provider)
+	- event: (FK: Event ID)
+	- startingPrice: Float
+	- price: float
+	- winner:(FK: User ID)] (bidder)
+	- status: AuctionStatus
+	- startTime: Date
+	- isValid: boolean
+
+Good
+id: int
+Name: string
+Image: blob
+Auction: Auction ID
+
+AuctionStatus
+OPEN, CLOSED, IN_PROGRESS
+
+Bid
+	- owner: int (FK: User ID) Bidder
+	- auction: int (FK: Auction ID)
+	- amount: float
+    - createdAt: Date
+```
