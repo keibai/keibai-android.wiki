@@ -1,9 +1,9 @@
 ## Table of contents
 
-- Daily meetings
-- Sprint planning
-  - Data models
-  - Mockups and Navigation
+- [Daily meetings](#daily-meetings)
+- [Sprint planning](#sprint-planning)
+  - [Data models](#data-models)
+  - [Mockups and Navigation](#mockups-and-navigation)
 
 ## Daily meetings
 
