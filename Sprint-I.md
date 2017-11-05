@@ -94,6 +94,12 @@ Also, we have to finish few auction layouts that are left, as we expected, and w
 
 ## Sprint Planning Meeting
 
+The first sprint will be mostly dedicated to the set up, of preferably both the client side (Android) and the server side (Java servlets).
+
+This includes the definition of the early requirements, mockups and navigation throughout the different parts of the application and data models.
+
+When it comes to coding, it is about constructing a boilerplate were to start from, defining a coding style that will be used throughout the application, a folder structure to be used and writing the basics of the client's applications based on the requirements we gather.
+
 ### Mockups and Navigation
 
 #### Homepage
