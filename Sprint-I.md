@@ -2,8 +2,8 @@
 
 - [Daily meetings](#daily-meetings)
 - [Sprint planning](#sprint-planning-meeting)
-  - [Data models](#data-models)
   - [Mockups and Navigation](#mockups-and-navigation)
+  - [Data models](#data-models)
 
 ## Daily meetings
 
