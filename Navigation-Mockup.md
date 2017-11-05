@@ -1,6 +1,6 @@
 ### Homepage:
 
-[[https://imgur.com/hjaQrOl]]
+[[https://i.imgur.com/hjaQrOl.png]]
 
 This is the screen of the homepage. You will arrive at this screen once you have signed up.
 Navigations:
