@@ -1,4 +1,9 @@
-# Sprint I
+## Table of contents
+
+- Daily meetings
+- Sprint planning
+  - Data models
+  - Mockups and Navigation
 
 ## Daily meetings
 
