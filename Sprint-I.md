@@ -269,6 +269,11 @@ This screen shows all the historical bid you have done during the event. Unlike 
 
 Overall, the feedback that we got from the product owners was positive. The application structure was as good as they expected and the current displayed data was alright, albeit incomplete. Nevertheless, they understood that we are in the very early stages of the product, and that there's a lot of content and logic missing.
 
+They had a few suggestions in regard of the current content and design application:
 
+* They found the main menu unclear and plain, specially when it comes to the creation of the events. They weren't able to figure out what the button meant at first.
+* The first toolbar icon in the profile page should lead to editing profile, instead of creating a new event.
+* The addition of money into the account should be simulated, at least until we get a 3rd party service integrated into the application.
+* It should be clear what happens after the auction is finished. This is something that we hadn't thought up until now.
 
 When it comes to the Agile methodology and our team, we believe that the work distribution was fair. However, we noticed on the Burndown chart that most of the work was completed in the last minute, which is something that we have to fix in the upcoming sprints. We think that, in part, it was because we had the work divided in big chunks, which didn't end up being closed until the last weekend. The second reason was the changes in priorities in the middle of the sprint by the product owners, that ended up changing our initial planning.
