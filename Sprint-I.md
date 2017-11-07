@@ -92,6 +92,10 @@ Yesterday we got project manager's feedback. We are doing well but some document
 
 Also, we have to finish few auction layouts that are left, as we expected, and we should be ready to go.
 
+### Nov 06, 2017
+
+Today we will close the first sprint. Yesterday we finished the last layouts and today we will work on some documentation stuff, such as the README and the LICENSE.
+
 ## Sprint Planning Meeting
 
 The first sprint will be mostly dedicated to the set up, of preferably both the client side (Android) and the server side (Java servlets).
