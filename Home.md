@@ -1,6 +1,7 @@
 ## Sprints
 
 - [Sprint I](https://github.com/keibai/keibai-android/wiki/Sprint-I)
+- [Sprint II](https://github.com/keibai/keibai-android/wiki/Sprint-II)
 
 ## Other
 
