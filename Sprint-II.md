@@ -5,7 +5,7 @@
 
 ## Daily meetings
 
-### Nov 09, 2017
+### Nov 07, 2017
 
 Sprint I is officially over. Today we'll discuss about the stuff that was done well, could be improved, and things that blocked our development during the first 2 weeks (aka. the Sprint Retrospective).
 
