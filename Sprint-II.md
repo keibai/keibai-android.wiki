@@ -17,7 +17,7 @@ We had a meeting today to discuss the main objective for the Sprint II. Final de
 
 ### Nov 09, 2017
 
-We discussed about the technology that will be used for the back end part, starting this second Sprint. Product owners were inclined towards the use of Servlets and PostgreSQL, and we realized that having them build with Maven and deployed Tomcat was probably the best option. Today we'll work on the project structure. However, due to the lack of expertise with Servlets, it is possible that the database setup might have to be posponed to tomorrow.
+We discussed about the technology that will be used for the back end part, starting this second Sprint. Product owners were inclined towards the use of Servlets and PostgreSQL, and we realized that having them build with Maven and deployed Tomcat was probably the best option. Today we'll work on the project structure. However, due to the lack of expertise with Servlets, it is possible that the database setup might have to be postponed to tomorrow.
 
 ### Nov 10, 2017
 
