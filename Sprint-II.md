@@ -17,13 +17,12 @@ We had a meeting today to discuss the main objective for the Sprint II. Final de
 
 ### Nov 09, 2017
 
-We discussed about Technology Discussion for this Sprint. Intellij, Maven and Tomcat was the final decision over Firebase. We started the setup and Installation of the softwares and applications.
-
-We started some initial preparation for the setting up of Database.
+We discussed about Technology Discussion for this Sprint amd Intellij, Maven and Tomcat was the final decision over Firebase. We have set up and installed the softwares and applications, and then started implementing the Database.
 
 ### Nov 10, 2017
 
-We continued the implementation and setting up of database. We defined the structure of our project and how the Database should function and keeping information.
+Continued the implementation and setting up Database. We defined the structure of our project and how the Database should function and keep information.
+
 
 ## Sprint Planning Meeting
 
