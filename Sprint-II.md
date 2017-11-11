@@ -23,6 +23,11 @@ We discussed about the technology that will be used for the back end part, start
 
 Continued the implementation and setting up Database. We defined the structure of our project and how the Database should function and keep information.
 
+### Nov 11, 2017
+
+Database configuration is working. Our last configuration steps are to make sure that the repository can handle new updates as well as being prepared to work us all, like we did with the Android project. Also, we'll start writing the script that will handle the creation of the very first version of database schema.
+
+Today, we'd also like to start with the data models on Java by following the DAO design pattern.
 
 ## Sprint Planning Meeting
 
