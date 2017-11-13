@@ -29,6 +29,12 @@ Database configuration is working. Our last configuration steps are to make sure
 
 Today, we'd also like to start with the data models on Java by following the DAO design pattern.
 
+### Nov 13, 2017
+
+Today we'll have a look at the DAO structure we built the previous days. We believe that the current design is good but maybe it can be done better. We should also set the DAO structure as complete so as to get working with the different implementations as soon as possible.
+
+Also, we have to work on the database scripts that can help us during the development, such a reset script for the databas since we'll be doing some initial database schema changes in the next few days.
+
 ## Sprint Planning Meeting
 
 The focus of this sprint will be set onto the server setup. That is, the very basic boilerplate for development, with the PostgreSQL setup, and a minimal server deployment setup onto a cloud server.
