@@ -35,6 +35,12 @@ Today we'll have a look at the DAO structure we built the previous days. We beli
 
 Also, we have to work on the database scripts that can help us during the development, such a reset script for the databas since we'll be doing some initial database schema changes in the next few days.
 
+### Nov 14, 2017
+
+Client side has to work with the server, so before moving further we thought it was interest to see how we were going to interact with it. It is time for us to check how to retrieve data from it and parse it appropriate, as well as how to send data.
+
+Today we're going to investigate about it, and try to reach a common API/methodology to work Server <-> Android.
+
 ## Sprint Planning Meeting
 
 The focus of this sprint will be set onto the server setup. That is, the very basic boilerplate for development, with the PostgreSQL setup, and a minimal server deployment setup onto a cloud server.
