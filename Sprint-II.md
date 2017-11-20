@@ -41,6 +41,28 @@ Client side has to work with the server, so before moving further we thought it 
 
 Today we're going to investigate about it, and try to reach a common API/methodology to work Server <-> Android.
 
+### Nov 15, 2017
+
+Our Java has to deal with SQL. Today we'll come up with a solution to work with it the cleanest way possible. Preferably, without having to mix SQL with our controllers and server logic.
+
+### Nov 16, 2017
+
+When we started working with DAOs we realized that visually testing them (i.e. Postman) wasn't a good solution, and that it wouldn't scale. That's why today we'll work on the setup of the tests so that we can get a robust system that works well.
+
+### Nov 17, 2017
+
+User is the first model that should be implemented. That is why today we'll work with it, implementing its own Model, SQL Data Model and its own endpoint.
+
+### Nov 18, 2017
+
+We're going to start implementing our first set of tests. This time, for the User model. We might also modify a bit the structure.
+
+### Nov 20, 2017
+
+Models have to be exported in JSON. So far, the solution we had up until now worked, but it was a little cumbersome. Today we'll think of an alternative way to get `gson` library working hand to hand with our models and DAO.
+
+In the second place, sign up should be set as complete as of today.
+
 ## Sprint Planning Meeting
 
 The focus of this sprint will be set onto the server setup. That is, the very basic boilerplate for development, with the PostgreSQL setup, and a minimal server deployment setup onto a cloud server.
