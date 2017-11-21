@@ -63,6 +63,12 @@ Models have to be exported in JSON. So far, the solution we had up until now wor
 
 In the second place, sign up should be set as complete as of today.
 
+### Nov 21, 2017
+
+Yesterday we finished some database integration tests. Nevertheless, we realized that we should preform some changes to the DAO in order to simplify the development of the servlets.
+
+Therefore, today we will start to adapting the implemented tests to the new changes, and also we will try to find if there is an easy way to test the servlets. Also, we will work in the sign in.
+
 ## Sprint Planning Meeting
 
 The focus of this sprint will be set onto the server setup. That is, the very basic boilerplate for development, with the PostgreSQL setup, and a minimal server deployment setup onto a cloud server.
