@@ -69,6 +69,38 @@ Yesterday we finished some database integration tests. Nevertheless, we realized
 
 Therefore, today we will start to adapting the implemented tests to the new changes, and also we will try to find if there is an easy way to test the servlets. Also, we will work in the sign in.
 
+### Nov 22, 2017
+
+A lot more tests have be written to be have all the current functionality tested. While we'll try to have some functionality completed today we'll focus mostly on tests of everything that has been implemented up until now.
+
+### Nov 23, 2017
+
+We've noticed that tests are very repetitive, so we'll work on abstracting some of the tests logic today, as well as doing some more tests.
+
+We're thinking of creating stubs for the most common Servlet methods, such as the ones which send in params, body, and other types of data, and responses.
+
+### Nov 24, 2017
+
+Account creation and signing is working. However, before working on the authentication on the Android side we have to have the signed in user recognition and also signing out.
+
+Parallelly, we'll be working on the creating of new events.
+
+### Nov 25, 2017
+
+The creation of the events if done, but we need to retrieve them somehow, which is what we'll be working on today. We'll also start with the auction entities and bids.
+
+### Nov 26, 2017
+
+Auction and bids are halfway done. We'll try to get them finished today.
+
+### Nov 27, 2017
+
+Sprint is ending today. We've noticed a few bugs on the server side of the application, as well as with the automatic deployment. For example, we've noticed that in some cases we're not properly validating foreign keys and body.
+
+When it comes to Travis, it might have an outdated context.xml. While we are not 100% sure about it, we'll investigate it.
+
+At the end of the day, we'll create new releases for both our backend and Android application.
+
 ## Sprint Planning Meeting
 
 The focus of this sprint will be set onto the server setup. That is, the very basic boilerplate for development, with the PostgreSQL setup, and a minimal server deployment setup onto a cloud server.
