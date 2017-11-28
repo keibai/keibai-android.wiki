@@ -6,7 +6,7 @@
 ## Daily meetings
 
 ### Nov 28, 2017
-
+We had a meeting today to discuss the main objective for the Sprint III, which is interaction between interface and database, now that we have covered both parts in the previous Sprints.  As this Sprint is very short on time (15 days), we will have another meeting shortly to discuss which functions are going to be our primary goal (priorities) and how to work on it.
 
 ## Sprint Planning Meeting
 
