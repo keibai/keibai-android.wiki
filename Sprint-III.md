@@ -8,6 +8,8 @@
 ### Nov 28, 2017
 
 
+## Sprint Planning Meeting
+
 Having done most of the Android part in the first Sprint and almost all of the backend api during the second, the objective of this Sprint will be to interact both parts into a whole. 
 
 There will be also some minor changes to the interface of Android, such as Homepage, relocating the buttons, adding Profile change functionality and so on that we have been reviewing and revising throughout the previous Sprints.
