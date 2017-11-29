@@ -8,6 +8,15 @@
 ### Nov 28, 2017
 We had a meeting today to discuss the main objective for the Sprint III, which is interaction between interface and database, now that we have covered both parts in the previous Sprints. As this Sprint will last for two weeks, we will have another meeting shortly to discuss which functions are going to be our primary goal (priorities) and how to work on it.
 
+### Nov 29, 2017
+Today the meeting consisted mainly of debating which functionalities we should do for this Sprint. The main idea is to implement as many funcionalities as possible, but taking into account the deadline and timespan of this Sprint, we have narrowed down and set our priorities to the following:
+
+1. HTTP + Layouts (the connection between android and API)
+2. User Authentification (Login page, create new user, login as existing user)
+3. Other functionalities (mainly the ones we have been able to test the API)
+
+This Sprint, same as the others, the implementation and development procedure will be worked in **parallel**. We have also created the kanban.
+
 ## Sprint Planning Meeting
 
 Having done most of the Android part in the first Sprint and almost all of the backend api during the second, the objective of this Sprint will be to interact both parts into a whole. 
