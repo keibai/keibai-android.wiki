@@ -17,6 +17,9 @@ Today the meeting will consist mainly of debating which functionalities we shoul
 
 This Sprint, same as the others, the implementation and development procedure will be worked in **parallel**. We will also create the kanban once we have decided on the weight of each task.
 
+### Nov 30, 2017
+As discussed in yesterday's meeting, we will be focusing on HTTP implementation. If we manage to finish it, we will also be starting with the shared preference implementation.
+
 ## Sprint Planning Meeting
 
 Having done most of the Android part in the first Sprint and almost all of the backend api during the second, the objective of this Sprint will be to interact both parts into a whole. 
