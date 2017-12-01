@@ -2,6 +2,7 @@
 
 - [Daily meetings](#daily-meetings)
 - [Sprint planning](#sprint-planning-meeting)
+- [Sprint retrospective](#sprint-retrospective)
 
 ## Daily meetings
 
@@ -106,3 +107,11 @@ At the end of the day, we'll create new releases for both our backend and Androi
 The focus of this sprint will be set onto the server setup. That is, the very basic boilerplate for development, with the PostgreSQL setup, and a minimal server deployment setup onto a cloud server.
 
 Authentication aims to be our secondary objective for the next two weeks.
+
+## Sprint retrospective
+
+After the three weeks of this sprint we have been able to setup the server and the database, and implement most of the servlets that we will need for out application.  Also, because we know that the server is a critical part, we have performed unit and integration tests for the most important parts of it.
+
+Despite of the fact that we have mainly focused on the server part, this has not been seen as a problem from the client point of view, as they have understood that a server in an advanced development state can contribute to an easier and more comfortable development process of the Android application in the next sprints.
+
+Following this reasoning, for the next sprint we will focus almost completely on the Android application, performing only the minimum necessary changes in the server side.
