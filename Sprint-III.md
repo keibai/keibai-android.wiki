@@ -30,6 +30,24 @@ We also want to improve our current project structure to handle a variable API U
 
 We'll be working on HTTP interaction of the first Android activities. That is authentication and events. We expect the very first ones to take slightly longer, due to having to do some research on form validation and such. By the end of the day we expect our application to be able to handle signed in users as well as to do publish some auction specific content to our server.
 
+### Dec 03, 2017
+
+Authentication logic works, it's time to finish the sign in / up layouts, including validation. We also want to improve our HTTP handler so as to handle edge cases which weren't considered up until now (such as a server timeout).
+
+Also, we'll work on the creation and list of events. This time, not just with the layout but also exchanging information with the API server.
+
+If we got enough time, we'll also start working on the profile page, the information of which will also be gathered from the API.
+
+### Dec 04, 2017
+
+We analysed the current status of the application, and we've found that there are a few things that have to be changed in order to proceed with the bidding, and the remaining user stories. Although we won't have enough time to tackle them all in a day, we'll keep them written down.
+
+- Events should have a status field, which keeps track of the different states (active, closed, in progress, finished).
+- Auctions should be declined, instead of deleting them immediately.
+- Time should be able to be expressed in minutes and hours, instead of seconds.
+
+Profile is half way done, we also have to work on it today.
+
 ## Sprint Planning Meeting
 
 Having done most of the Android part in the first Sprint and almost all of the backend api during the second, the objective of this Sprint will be to interact both parts into a whole. 
