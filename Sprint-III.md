@@ -48,6 +48,36 @@ We analysed the current status of the application, and we've found that there ar
 
 Profile is half way done, we also have to work on it today.
 
+### Dec 05, 2017
+
+We'll be writing our first database update today, to enable changing between event status. In the same update, we also want to make our database able to handle more validation states of auctions.
+
+In addition to that, the authentication should be fully set as done today. The only that we are missing is the sign out functionality that we'll be doing today.
+
+### Dec 06, 2017
+
+Sign out is half way done, which is the first thing that we'll be working on today. Auction states are also incomplete, and we'll also work on them today.
+
+### Dec 07, 2017
+
+Managing the database is currently arduous. We want to make this easier, especially for development. We'll be working on some script that does this for us automatically, including upgrading the database to get to the latest version. 
+
+### Dec 08, 2017
+
+Event management should be done today. That includes starting and ending events, by the owner of the event, which is both a API and client work.
+
+We'll also be improving the current functionality of the user activity, focusing on the auctions that have been created by the user.
+
+### Dec 11, 2017
+
+Sprint is finishing tomorrow. We have some work left to fix, as well as a few bugs to fix. We'll try to address them today.
+
+Also, we want to get the logo done.
+
+### Dec 12, 2017
+
+Last day of the sprint. We'll go over the application to make sure it is working as expected and to fix bugs that have come up in the last minute.
+
 ## Sprint Planning Meeting
 
 Having done most of the Android part in the first Sprint and almost all of the backend api during the second, the objective of this Sprint will be to interact both parts into a whole. 
