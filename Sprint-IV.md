@@ -21,4 +21,4 @@ It comprises the whole bidding panel. Layout was pretty much done in the first s
 
 2. The interface:
 
-While the Android layouts are operative, we are barely using Android Material design components. As an Android application, we believe should try to make it as material as possible, or at least have some decent design on which users feel comfortable to bid with. It should be as user-friendly as possible.
+While the Android layouts are operative, we are barely using Android Material design components. As an Android application, we believe we should try to make it as material as possible, or at least, have some decent design on which the users can feel comfortable to bid with. It should be as user-friendly as possible.
