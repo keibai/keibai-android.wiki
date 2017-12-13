@@ -11,7 +11,14 @@ New sprint has just started. Today we'll be deciding the work that we'll be doin
 
 ## Sprint Planning Meeting
 
-After finishing most of the interaction and functionality implementations between server database and interface, for this Sprint we will  be focusing on two aspects:
+In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
 
-- Improve interface layout (to be more user-friendly)
-- Auction logic (English and Combinatorial)
+What's left to do, and should be done in this fourth sprint is:
+
+1. The bidding part:
+
+It comprises the whole bidding panel. Layout was pretty much done in the first sprint, but that is not the case with the interaction with the server. Also, we want to make it possible to bid in real time, possibly with WebSockets. That is expected to take a considerable amount of time in this sprint because of the WebSockets setup, its server side end points and the bidding strategies that event owner will be able to choose for their auctions.
+
+2. The interface:
+
+While the Android layouts are operative, we are barely using Android Material design components. As an Android application, we believe should try to make it as material as possible, or at least have some decent design on which users feel comfortable to bid with. It should be as user-friendly as possible.
