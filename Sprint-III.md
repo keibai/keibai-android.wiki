@@ -78,10 +78,6 @@ Also, we want to get the logo done.
 
 Last day of the sprint. We'll go over the application to make sure it is working as expected and to fix bugs that have come up in the last minute.
 
-### Dec 13, 2017
-
-New sprint has just started. Today we'll be deciding the work that we'll be doing in this sprint. We'll invest the most time into deciding each of the new tasks that each member has to do now, so as to make sure to have a complete application by the end of the sprint.
-
 ## Sprint Planning Meeting
 
 Having done most of the Android part in the first Sprint and almost all of the backend api during the second, the objective of this Sprint will be to interact both parts into a whole. 
