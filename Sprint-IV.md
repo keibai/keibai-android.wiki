@@ -7,6 +7,7 @@
 
 ### Dec 13, 2017
 
+New sprint has just started. Today we'll be deciding the work that we'll be doing in this sprint. We'll invest the most time into deciding each of the new tasks that each member has to do now, so as to make sure to have a complete application by the end of the sprint.
 
 ## Sprint Planning Meeting
 
