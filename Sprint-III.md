@@ -2,6 +2,7 @@
 
 - [Daily meetings](#daily-meetings)
 - [Sprint planning](#sprint-planning-meeting)
+- [Sprint retrospective](#sprint-retrospective)
 
 ## Daily meetings
 
@@ -83,3 +84,13 @@ Last day of the sprint. We'll go over the application to make sure it is working
 Having done most of the Android part in the first Sprint and almost all of the backend api during the second, the objective of this Sprint will be to interact both parts into a whole. 
 
 There will be also some minor changes to the interface of Android, such as Homepage, relocating the buttons, adding Profile change functionality and so on that we have been reviewing and revising throughout the previous Sprints.
+
+## Sprint retrospective
+
+During this Sprint, we have been able to verify the correct function of our API by interacting Android with our server side database. This Sprint had less time compared to the previous one, which resulted in us only being able to do some minor part of the application, such as listing log, updating credits, minor changes. 
+
+As we were testing, we also added some minor changes to API and Android side because there were some functions we found that was necessary or convenient to simplify some future implementations. 
+
+This Sprint has been a success since we are now able to interact between Android and database, which will be the main base for our next Sprint, consisting mainly of two aspects:
+- Implement the auction logic (which is the core of the whole project)
+- Improve the interface.
