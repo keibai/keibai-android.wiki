@@ -11,7 +11,7 @@ New sprint has just started. Today we'll be deciding the work that we'll be doin
 
 ### Dec 14, 2017
 
-Today we will create the kanban and the issues of our project. Although we have a lot of time for this Sprint, we also have a lot of work to do as we have seen yesterday. Once all issues has been decided, we will also set our priorities on the most important ones.
+Today we will create the kanban and the issues of our project. Although we have a lot of time for this Sprint, we also have a lot of work to do as we have seen yesterday. Once all issues have been decided, we will also set our priorities on the most important ones.
 
 ## Sprint Planning Meeting
 
