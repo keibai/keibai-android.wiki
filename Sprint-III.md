@@ -87,7 +87,7 @@ There will be also some minor changes to the interface of Android, such as Homep
 
 ## Sprint retrospective
 
-During this Sprint, we have been able to verify the correct function of our API by interacting Android with our server side database. This Sprint had less time compared to the previous one, which resulted in us only being able to do some minor part of the application, such as listing log, updating credits, minor changes. 
+During this Sprint, we have been able to verify the correct function of our API by interacting Android with our server side database. This Sprint had less time compared to the previous one, which resulted in us only being able to do some minor part of the application, such as listing log, updating credits, etc. 
 
 As we were testing, we also added some minor changes to API and Android side because there were some functions we found that was necessary or convenient to simplify some future implementations. 
 
