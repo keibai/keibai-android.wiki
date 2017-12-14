@@ -9,6 +9,10 @@
 
 New sprint has just started. Today we'll be deciding the work that we'll be doing in this sprint. We'll invest the most time into deciding each of the new tasks that each member has to do now, so as to make sure to have a complete application by the end of the sprint.
 
+### Dec 14, 2017
+
+Today we will create the kanban and the issues of our project. Although we have a lot of time for this Sprint, we also have a lot of work to do as we have seen yesterday. Once all issues has been decided, we will also set our priorities on the most important ones.
+
 ## Sprint Planning Meeting
 
 In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
