@@ -13,6 +13,10 @@ New sprint has just started. Today we'll be deciding the work that we'll be doin
 
 Today we will create the kanban and the issues of our project. Although we have a lot of time for this Sprint, we also have a lot of work to do as we have seen yesterday. Once all issues have been decided, we will also set our priorities on the most important ones.
 
+### Dec 15, 2017
+
+English auctions have to be closed at some point in time. We'll do some research on how to do that server side (by doing some sort of timestamp saving, signals, etc.). After an auction has been closed it should notify the clients that are participating in the event.
+
 ## Sprint Planning Meeting
 
 In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
