@@ -19,7 +19,7 @@ English auctions have to be closed at some point in time. We'll do some research
 
 ### Dec 16, 2017
 
-Today we will be doing the calculation of Cost and Profit of our project by taking in to account all the factors such as hardware, software license, marketing, user, etc. In order to have more information and be able to have more realistic data in calculation, we will also contact some active auction companies via E-mail.
+Today we will be doing the calculation of Cost and Profit of our project by taking in to account all the factors such as hardware, software license, marketing, user, etc. 
 
 ## Sprint Planning Meeting
 
