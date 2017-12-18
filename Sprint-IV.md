@@ -17,6 +17,10 @@ Today we will create the kanban and the issues of our project. Although we have 
 
 English auctions have to be closed at some point in time. We'll do some research on how to do that server side (by doing some sort of timestamp saving, signals, etc.). After an auction has been closed it should notify the clients that are participating in the event.
 
+### Dec 16, 2017
+
+Today we will be doing the calculation of Cost and Profit of our project by taking in to account all the factors such as hardware, software license, marketing, user, etc. In order to have more information and be able to have more realistic data in calculation, we will also contact some active auction companies via E-mail.
+
 ## Sprint Planning Meeting
 
 In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
