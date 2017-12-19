@@ -19,7 +19,13 @@ English auctions have to be closed at some point in time. We'll do some research
 
 ### Dec 16, 2017
 
-Today we will be doing the calculation of Cost and Profit of our project by taking in to account all the factors such as hardware, software license, marketing, user, etc. 
+Today we will be doing the calculation of Cost and Profit of our project by taking in to account all the factors such as hardware, software license, marketing, user, etc.
+
+### Dec 18, 2017
+
+Today we'll get started with websockets on the server side. Websockets will handle our bids, but first we need to do some general setup so as to be able to authenticate and send / receive requests.
+
+Parallely, we'll start researching about interface and Android built-in components.
 
 ## Sprint Planning Meeting
 
