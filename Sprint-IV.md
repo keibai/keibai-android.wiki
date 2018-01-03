@@ -27,6 +27,10 @@ Today we'll get started with websockets on the server side. Websockets will hand
 
 Parallely, we'll start researching about interface and Android built-in components.
 
+### Jan 2, 2018
+
+We will mainly focus on interface modification today. To start off, we will be changing Home Screen (there is a whole blank space that needs to be edited), Profile Screen (trying to display the information using a strict format) and maybe some change to colors (we want to follow the color of our logo, which is orange) and also the English Auction interface (adding a scrollbar, etc).
+
 ## Sprint Planning Meeting
 
 In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
