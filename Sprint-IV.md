@@ -35,10 +35,6 @@ We will mainly focus on interface modification today. To start off, we will be c
 
 Today we will try to implement the English auction using WebSocket, which we have been investigating and testing out druing the past weeks. Due to some possible changes on the English Auction, the changes to its interface will be postponed until the finish of its implementation.
 
-### Jan 4, 2018
-
-We are nearing the finish for English auction, so today's schedule will be to start changing some of its interfaces. We also have planned to start implementing the Combinatorial auction, which will also include the some minor changes to its interface.
-
 ## Sprint Planning Meeting
 
 In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
