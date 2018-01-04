@@ -31,6 +31,14 @@ Parallely, we'll start researching about interface and Android built-in componen
 
 We will mainly focus on interface modification today. To start off, we will be changing Home Screen (there is a whole blank space that needs to be edited), Profile Screen (trying to display the information using a strict format) and maybe some change to colors (we want to follow the color of our logo, which is orange) and also the English Auction interface (adding a scrollbar, etc).
 
+### Jan 3, 2018
+
+Today we will try to implement the English auction using WebSocket, which we have been investigating and testing out druing the past weeks. Due to some possible changes on the English Auction, the changes to its interface will be postponed until the finish of its implementation.
+
+### Jan 4, 2018
+
+We are nearing the finish for English auction, so today's schedule will be to start changing some of its interfaces. We also have planned to start implementing the Combinatorial auction, which will also include the some minor changes to its interface.
+
 ## Sprint Planning Meeting
 
 In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
