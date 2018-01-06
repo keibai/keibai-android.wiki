@@ -33,7 +33,19 @@ We will mainly focus on interface modification today. To start off, we will be c
 
 ### Jan 3, 2018
 
-Today we will try to implement the English auction using WebSocket, which we have been investigating and testing out druing the past weeks. Due to some possible changes on the English Auction, the changes to its interface will be postponed until the finish of its implementation.
+Today we will try to implement the English auction using WebSocket, which we have been investigating and testing out during the past weeks. Due to some possible changes on the English Auction, the changes to its interface will be postponed until the finish of its implementation.
+
+### Jan 4, 2018
+
+We will start with combinatorial auctions. First of all, we need to search an Integer Linear Programming solver that can be installed using Maven to simplify our deployment to Heroku. Also, we have to represent combinatorial auctions into a linear program mathematical model that the solver will solve. Also, we will continue with the WebSocket implementation, this time focusing more on the client.
+
+### Jan 5, 2018
+
+After several hours of searching, yesterday we finally found the solver that we will use to solve combinatorial auctions. Today we will study how to represent out mathematical model using the solver syntax. WebSocket implementation is in progress, and we will start the implementation of some mocks to test them on the server.
+
+### Jan 6, 2018
+
+Today we will finish the implementation of WebSockets tests. Also, we will continue with the design of English auction layout and start the combinatorial bidding layout and its client implementation.
 
 ## Sprint Planning Meeting
 
