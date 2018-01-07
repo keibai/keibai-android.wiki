@@ -47,6 +47,12 @@ After several hours of searching, yesterday we finally found the solver that we 
 
 Today we will finish the implementation of WebSockets tests. Also, we will continue with the design of English auction layout and start the combinatorial bidding layout and its client implementation.
 
+### Jan 7, 2018
+
+Bidding through WebSockets was finished late yesterday. We will be merging them today, and getting them ready on the client. It will be mostly a integration work today because we have it pretty much ready on both sides (server and client), and also the interface, but they have to be coupled with the right calls.
+
+Interface-wise, we will also be improving mostly bid related layouts today.
+
 ## Sprint Planning Meeting
 
 In the previous Sprint, we finished most of the interaction client <-> server. We are now able to authenticate, create new events and auctions, add new credit and retrieve some information about the user activity.
