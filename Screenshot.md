@@ -4,7 +4,7 @@ https://i.imgur.com/qXQOsmS.png
 
 # English and Combinatorial Auction
 
-(https://i.imgur.com/sry7jOX.png)
+!(https://i.imgur.com/sry7jOX.png)
 
 # Logs
 
