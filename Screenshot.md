@@ -1,6 +1,6 @@
 # Virtual Transaction
 
-https://i.imgur.com/qXQOsmS.png
+![](https://i.imgur.com/qXQOsmS.png)
 
 # English and Combinatorial Auction
 
